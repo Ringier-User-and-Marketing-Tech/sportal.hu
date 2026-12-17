@@ -1,0 +1,4 @@
+{foreach articles as i, item}
+{item.title};{join(item.tags, ", ")};{item.weight};<a href="{item.url}">{item.url}</a>;{date('MMddyyyy', item.date)}<br>
+{/foreach}
+<p><small>If you believe this has been sent to you in error, please safely <a href="{optout_confirm_url}">unsubscribe</a>.</small></p>

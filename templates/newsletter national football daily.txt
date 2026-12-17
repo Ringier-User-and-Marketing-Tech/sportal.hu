@@ -1,0 +1,43 @@
+Sportal.hu <https://www.sportal.hu/>
+
+
+*{articles[0].title}*
+{articles[0].description}
+Olvass Tovább: <{articles[0].url}>
+
+*{articles[1].title}*
+{articles[1].description}
+Olvass Tovább: <{articles[1].url}>
+
+
+*{articles[2].title}*
+{articles[2].description}
+Olvass Tovább: <{articles[2].url}>
+
+
+*{articles[3].title}*
+{articles[3].description}
+Olvass Tovább: <{articles[3].url}>
+
+
+*{articles[4].title}*
+{articles[4].description}
+Olvass Tovább: <{articles[4].url}>
+
+
+*{articles[5].title}*
+{articles[5].description}
+Olvass Tovább: <{articles[5].url}>
+
+
+---------------------------------------------------------------------------------------------------------
+
+© {date("yyyy")} Ringier Sports Media Hungary Kft.
+
+Címünk: 1122 Budapest, Városmajor utca 11
+
+Azért kaptad ezt a levelet, mert feliratkoztál hírlevelünkre. Szeretnéd módosítani a beállításaidat vagy nem szeretnél több hírlevelet kapni tőlünk? Iratkozz le itt! <{optout_confirm_url}>
+
+Adatkezelési tájékoztató. <https://www.sportal.hu/jogi-nyilatkozatok>
+
+Megnyitom böngészőben <{view_url}>

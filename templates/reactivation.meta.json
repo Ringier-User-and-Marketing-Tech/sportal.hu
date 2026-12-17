@@ -1,0 +1,25 @@
+{
+  "id": 147622129,
+  "name": "reactivation",
+  "public_name": "reactivation",
+  "subject": "Itt az idő, hogy visszatérj a pályára!",
+  "preheader": null,
+  "from_name": "Sportal.hu",
+  "from_email": "hello@sportal.hu",
+  "replyto_email": null,
+  "labels": "reactivation",
+  "teams": "International",
+  "folder": null,
+  "setup": "{**NEWSLETTER SECTION**}\n\n<!--Build a list of all newsletters-->\n\n{set('newsletters', [])}\n\n{newsletters =  [{\n\"name\":\"Mai gólok és nyilatkozatok napi hírlevél\",\n\"description\":\"A sportal.hu legfrissebb híreit tartalmazó hírlevél. Ha ezt választod, akkor mindent megtudsz a sport világáról. Elsőként értesülsz tőlünk minden fontos információról, megkapod a legérdekesebb interjúkat és videókat amikről aznap beszélnek. Postafiókodba hozzuk a világsztárokat!\",\n\"link\":\"https://sportal.hu/?sailthru_vars[nl_daily_summary_subscription]=subscribed\",\n\"image\":\"https://media.sailthru.com/7fw/1k9/a/o/68fb79f3d45a1.png\",\n\"status\":nl_daily_summary_subscription,\n\"variable\":\"nl_daily_summary_subscription\"\n},{\n\"name\":\"Kézilabda – Heti körkép\",\n\"description\":\"Csatlakozz a kézilabda közösségünkhöz, és kapj minden héten híreket, elemzéseket és játékosbemutatókat a postaládádba.\",\n\"link\":\"https://sportal.hu/?sailthru_vars[nl_handball_weekly_subscription]=subscribed\",\n\"image\":\"https://media.sailthru.com/7fw/1k9/a/o/68fb7a1d986d9.png\",\n\"status\":nl_handball_weekly_subscription,\n\"variable\":\"nl_handball_weekly_subscription\"\n},{\n\"name\":\"Magyar foci – Reflektorfényben az NB I\",\n\"description\":\"Csatlakozz a hazai futballközösségünkhöz, és kapj minden nap friss híreket, elemzéseket és játékosbemutatókat a postaládádba.\",\n\"link\":\"https://sportal.hu/?sailthru_vars[nl_national_football_daily_subscription]=subscribed\",\n\"image\":\"https://media.sailthru.com/7fw/1k9/a/o/68fb7a3978289.png\",\n\"status\":nl_national_football_daily_subscription,\n\"variable\":\"nl_national_football_daily_subscription\"\n},{\n\"name\":\"Nemzetközi foci – Gólok, Sztárok, Sztorik\",\n\"description\":\"Csatlakozz a nemzetközi futballközösségünkhöz, és kapj minden nap friss híreket, elemzéseket és játékosbemutatókat a postaládádba.\",\n\"link\":\"https://sportal.hu/?sailthru_vars[nl_international_football_daily_subscription]=subscribed\",\n\"image\":\"https://media.sailthru.com/7fw/1k9/a/o/68fb7a50b1085.png\",\n\"status\":nl_international_football_daily_subscription,\n\"variable\":\"nl_international_football_daily_subscription\"\n}]}\n\n\n\n<!--Create empty subscribed and notsubscribed lists-->\n\n{set('subscribed', [])}\n{set('notsubscribed', [])}\n\n<!--Check Subscription Status and Add to respective list-->\n\n{foreach newsletters as newsletter}\n\n{if newsletter.status == \"subscribed\"}\n\n{subscribed = subscribed + newsletter}\n\n{else}\n\n{notsubscribed = notsubscribed + newsletter}\n\n{/if}\n\n{/foreach}\n\n\n{**ARTICLE PERSONALISATION**}\n\n{content = content}\n\n{**Filter through content tags and find the top tag**}\n{articles_tags = []}\n\n{foreach content as articles}\n   {foreach articles.tags as tag}\n {if horizon_interest(tag) > 0}\n          {push(\"articles_tags\", {\"name\": tag, \"score\": horizon_interest(tag)})}\n      {/if}\n    {/foreach}\n{/foreach}\n\n{**If there are article tags of interest**}\n{if length(articles_tags) > 0}\n   {articles_tags = dedupe(articles_tags, \"name\")}\n   {sorted_tags = sort(articles_tags, \"-score\")}\n   {top_tags = slice(sorted_tags, 0, 10)}\n   {final_tags = []}\n   {foreach top_tags as tag}\n       {push(\"final_tags\", tag.name)}\n   {/foreach}\n{/if}\n\n{**Personalize based on interest tags**}\n{* 1. Attempt to find ten articles with user's interest tags *}\n{articles = personalize({\n\"content\" : content,\n\"size\": 10,\n\"algorithm\": \"interest\",\n\"max_days_old\": 7,\n\"remove_recently_viewed\": true\n})}})}\n\n{* 2. If ten items aren't found, backfill with heat content, sorted by weight *}\n{if length(articles) < 10}\n{fallback= sort(content, '-weight')}\n{articles = articles + fallback}\n{articles = dedupe(articles, 'title')}\n{/if}\n\n{articles = slice(articles, 0, 10)}",
+  "test_vars": "{\"name\":\"\"}",
+  "data_feed_url": "http://feed.sailthru.com/ws/feed?id=69133d9f5ce9b5c21a0cb35c",
+  "link_params": {
+    "utm_source": "relationship",
+    "utm_medium": "email",
+    "utm_campaign": "reactivation",
+    "utm_content": "{date('YYYY-MM-dd')}"
+  },
+  "is_link_tracking": true,
+  "is_google_analytics": false,
+  "modify_time": "Tue, 11 Nov 2025 14:56:38 +0100"
+}

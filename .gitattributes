@@ -1,0 +1,2 @@
+# Keep template code byte-for-byte as Sailthru stores it (some files use CRLF)
+* -text

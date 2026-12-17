@@ -1,0 +1,156 @@
+{
+  "client_id": 9645,
+  "name": "Ringier Hungary - Sportal.hu",
+  "exported_at": "2026-12-17T07:11:18.183Z",
+  "html_templates": 29,
+  "includes": 12,
+  "drag_and_drop_templates_not_mirrored": 928,
+  "folders": [],
+  "templates": [
+    {
+      "file": "BET1 - HTML",
+      "id": 6172796,
+      "name": "BET1 - HTML"
+    },
+    {
+      "file": "BET2 - HTML",
+      "id": 6172798,
+      "name": "BET2 - HTML"
+    },
+    {
+      "file": "BET3 - HTML",
+      "id": 6172800,
+      "name": "BET3 - HTML"
+    },
+    {
+      "file": "BET4 - HTML",
+      "id": 6172801,
+      "name": "BET4 - HTML"
+    },
+    {
+      "file": "BET5 - HTML",
+      "id": 6172807,
+      "name": "BET5 - HTML"
+    },
+    {
+      "file": "BET6 - HTML",
+      "id": 6172808,
+      "name": "BET6 - HTML"
+    },
+    {
+      "file": "BET7 - HTML",
+      "id": 6172809,
+      "name": "BET7 - HTML"
+    },
+    {
+      "file": "betting course episode 1",
+      "id": 6375797,
+      "name": "betting course episode 1"
+    },
+    {
+      "file": "betting course episode 2",
+      "id": 6375798,
+      "name": "betting course episode 2"
+    },
+    {
+      "file": "betting course episode 3",
+      "id": 6375799,
+      "name": "betting course episode 3"
+    },
+    {
+      "file": "betting course episode 4",
+      "id": 6375800,
+      "name": "betting course episode 4"
+    },
+    {
+      "file": "betting course episode 5",
+      "id": 6375803,
+      "name": "betting course episode 5"
+    },
+    {
+      "file": "betting course episode 6",
+      "id": 6375804,
+      "name": "betting course episode 6"
+    },
+    {
+      "file": "betting course episode 7",
+      "id": 6375806,
+      "name": "betting course episode 7"
+    },
+    {
+      "file": "New Template from 2023. augusztus 21. 23_08_07",
+      "id": 6236491,
+      "name": "New Template from 2023. augusztus 21. 23:08:07"
+    },
+    {
+      "file": "New Template from 2023. október 29. 21_34_44",
+      "id": 6353645,
+      "name": "New Template from 2023. október 29. 21:34:44"
+    },
+    {
+      "file": "New Template from 2024. január 12. 22_15_09",
+      "id": 7412393,
+      "name": "New Template from 2024. január 12. 22:15:09"
+    },
+    {
+      "file": "newsletter",
+      "id": 147643564,
+      "name": "newsletter"
+    },
+    {
+      "file": "newsletter daily summary",
+      "id": 147484393,
+      "name": "newsletter daily summary"
+    },
+    {
+      "file": "newsletter handball weekly",
+      "id": 147591973,
+      "name": "newsletter handball weekly"
+    },
+    {
+      "file": "newsletter international football daily",
+      "id": 147591985,
+      "name": "newsletter international football daily"
+    },
+    {
+      "file": "newsletter national football daily",
+      "id": 147591982,
+      "name": "newsletter national football daily"
+    },
+    {
+      "file": "reactivation",
+      "id": 147622129,
+      "name": "reactivation"
+    },
+    {
+      "file": "subscription follow up 1",
+      "id": 6375807,
+      "name": "subscription follow up 1"
+    },
+    {
+      "file": "subscription follow up 2",
+      "id": 6375809,
+      "name": "subscription follow up 2"
+    },
+    {
+      "file": "welcome daily",
+      "id": 5971041,
+      "name": "welcome daily"
+    },
+    {
+      "file": "welcome handball weekly",
+      "id": 147603734,
+      "name": "welcome handball weekly"
+    },
+    {
+      "file": "welcome international football daily",
+      "id": 147603733,
+      "name": "welcome international football daily"
+    },
+    {
+      "file": "welcome national football daily",
+      "id": 147603732,
+      "name": "welcome national football daily"
+    }
+  ]
+}

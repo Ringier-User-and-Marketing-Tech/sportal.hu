@@ -1,0 +1,25 @@
+{
+  "id": 5971041,
+  "name": "welcome daily",
+  "public_name": "welcome daily",
+  "subject": "Köszönjük, hogy feliratkoztál a Sportal hírlevelére",
+  "preheader": null,
+  "from_name": "Sportal.hu",
+  "from_email": "hello@sportal.hu",
+  "replyto_email": null,
+  "labels": "core, lifecycle optimiser, welcome daily",
+  "teams": "International",
+  "folder": null,
+  "setup": null,
+  "test_vars": null,
+  "data_feed_url": null,
+  "link_params": {
+    "utm_source": "relationship",
+    "utm_medium": "email",
+    "utm_campaign": "welcome-daily",
+    "utm_content": "{date('YYYY-MM-dd')}"
+  },
+  "is_link_tracking": true,
+  "is_google_analytics": false,
+  "modify_time": "Mon, 27 Oct 2025 09:25:24 +0100"
+}

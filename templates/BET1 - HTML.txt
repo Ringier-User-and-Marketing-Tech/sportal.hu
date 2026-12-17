@@ -1,0 +1,55 @@
+Ide írd a láthatatlan tartalmat.....
+
+Sportal logó <https://sportal.blikk.hu/>
+Telefon képernyőjéből kiugró focilabda
+
+Sportal logó <https://sportal.blikk.hu/>
+Telefon képernyőjéből kiugró focilabda
+
+Kedves {first_name}!
+
+Örömünkre szolgál, hogy csatlakoztál online Fogadási Akadémiánkhoz. 7 részes, izgalmas e-mail-sorozatunk célja, hogy ne csak a lelátón üljünk együtt, hanem a sportfogadás izgalmas és misztikus világát is közelebb hozzuk hozzád.
+
+Talán korábban Te is többet veszítettél, mint amennyit nyertél. Most viszont itt az ideje, hogy forduljon a kocka!
+
+Sorozatunkban:
+
+🟥 Piros lapot adunk a tájékozatlanságnak
+
+🎯 Belőjük a legnyerőbb sportágakat
+
+🏆 Felugrunk a fogadási lehetőségek csúcsáig
+
+💰 Hatékony tippekkel emeljük a tétet (és a szorzót)
+
+⚽ Gólpasszal felérő infókat osztunk meg a fogadási kifejezésekkel kapcsolatban
+
+A kezdőrúgást holnap végezzük el. Az első leckéből megtudhatod, hogyan válaszd ki, hogy milyen formában fogadj! Ne feledd, a sportal.hu nemcsak fogadási tanácsokkal lát el, hanem megbízható adatokkal és izgalmas cikkekkel is, hogy teljes képet kaphass a sport világáról.
+
+Felkészültél?
+
+A Fogadási Kisokos 1. része hamarosan landol postaládádban. Használd egészséggel (és nagyobb nyereményekkel)!
+
+Üdvözlettel,
+
+A sportal.hu szakértő csapata
+
+zsákolás <https://sportal.blikk.hu/fb/esemenynaptar>
+
+kapurarúgás <https://sportal.blikk.hu/labdarugas>
+
+bicikliző, úszó és egy futó <https://sportal.blikk.hu/egyeni-sportok>
+
+kosárlabda kosárpalánkkal <https://sportal.blikk.hu/csapatjatekok>
+
+Forma-1 aszfalt kép <https://sportal.blikk.hu/forma-1>
+
+zsékolás
+kapurarúgás
+Kosárlabda és kosárpalánk
+egy bicikliző, úszó és egy futó
+forma-1-es pálya
+
+{include "7dfooter"}
+
+If you believe this has been sent to you in error, please click <{optout_confirm_url}> to safely unsubscribe.

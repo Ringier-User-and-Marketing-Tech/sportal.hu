@@ -1,0 +1,25 @@
+{
+  "id": 147591985,
+  "name": "newsletter international football daily",
+  "public_name": "newsletter international football daily",
+  "subject": "{articles[0].title}",
+  "preheader": null,
+  "from_name": "Sportal.hu",
+  "from_email": "hello@sportal.hu",
+  "replyto_email": null,
+  "labels": "core, newsletter international football daily",
+  "teams": "International, Venture",
+  "folder": null,
+  "setup": "{months_map = {\n\"January\":\"január\",\n\"February\":\"február\",\n\"March\":\"március\",\n\"April\":\"április\",\n\"May\":\"május\",\n\"June\":\"június\",\n\"July\":\"július\",\n\"August\":\"augusztus\",\n\"September\":\"szeptember\",\n\"October\":\"október\",\n\"November\":\"november\",\n\"December\":\"december\"\n}}\n{getLocalMonth = lambda x: months_map[x]}\n{send_day = date('d', time(\"now\"))}\n{send_month = getLocalMonth(date('MMMM', time(\"now\")))}\n\n{content = content}\n\n{**Filter through content tags and find the top tag**}\n{articles_tags = []}\n\n{foreach content as articles}\n   {foreach articles.tags as tag}\n {if horizon_interest(tag) > 0}\n          {push(\"articles_tags\", {\"name\": tag, \"score\": horizon_interest(tag)})}\n      {/if}\n    {/foreach}\n{/foreach}\n\n{**If there are article tags of interest**}\n{if length(articles_tags) > 0}\n   {articles_tags = dedupe(articles_tags, \"name\")}\n   {sorted_tags = sort(articles_tags, \"-score\")}\n   {top_tags = slice(sorted_tags, 0, 10)}\n   {final_tags = []}\n   {foreach top_tags as tag}\n       {push(\"final_tags\", tag.name)}\n   {/foreach}\n{/if}\n\n{**Personalize based on interest tags**}\n{* 1. Attempt to find ten articles with user's interest tags *}\n{articles = personalize({\n\"content\" : content,\n\"size\": 10,\n\"algorithm\": \"interest\",\n\"max_days_old\": 1,\n\"remove_recently_viewed\": true\n})}})}\n\n{* 2. If ten items aren't found, backfill with heat content, sorted by weight *}\n{if length(articles) < 10}\n{fallback= sort(content, '-weight')}\n{articles = articles + fallback}\n{articles = dedupe(tentative, 'title')}\n{/if}\n\n{articles = slice(articles, 0, 10)}",
+  "test_vars": null,
+  "data_feed_url": "http://feed.sailthru.com/ws/feed?id=68d6989860e1cc4f280bd00c",
+  "link_params": {
+    "utm_source": "newsletter",
+    "utm_medium": "email",
+    "utm_campaign": "newsletter-international-football-daily",
+    "utm_content": "{date('YYYY-MM-dd')}"
+  },
+  "is_link_tracking": true,
+  "is_google_analytics": false,
+  "modify_time": "Thu, 27 Nov 2025 11:32:34 +0100"
+}

@@ -1,0 +1,20 @@
+{
+  "id": 147643564,
+  "name": "newsletter",
+  "public_name": null,
+  "subject": null,
+  "preheader": null,
+  "from_name": null,
+  "from_email": null,
+  "replyto_email": null,
+  "labels": null,
+  "teams": null,
+  "folder": null,
+  "setup": "{articles = content}\n\n{articles = sort(articles, '-date')}",
+  "test_vars": null,
+  "data_feed_url": "http://feed.sailthru.com/ws/feed?id=693167197487a1a0590523e8",
+  "link_params": null,
+  "is_link_tracking": true,
+  "is_google_analytics": false,
+  "modify_time": "Thu, 04 Dec 2025 11:49:21 +0100"
+}

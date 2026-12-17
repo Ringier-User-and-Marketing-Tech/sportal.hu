@@ -1,0 +1,25 @@
+{
+  "id": 147603733,
+  "name": "welcome international football daily",
+  "public_name": "welcome international football daily",
+  "subject": "⚽ Örülünk, hogy itt vagy velünk!",
+  "preheader": null,
+  "from_name": "Sportal.hu",
+  "from_email": "hello@sportal.hu",
+  "replyto_email": null,
+  "labels": "welcome international football daily",
+  "teams": "International",
+  "folder": null,
+  "setup": null,
+  "test_vars": null,
+  "data_feed_url": null,
+  "link_params": {
+    "utm_source": "relationship",
+    "utm_medium": "email",
+    "utm_campaign": "welcome-international-football-daily",
+    "utm_content": "{date('YYYY-MM-dd')}"
+  },
+  "is_link_tracking": true,
+  "is_google_analytics": false,
+  "modify_time": "Tue, 11 Nov 2025 14:40:12 +0100"
+}
